@@ -2,6 +2,10 @@
 
 # Laravel Go CNPJ
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-cnpj?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cnpj/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-cnpj/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cnpj/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-cnpj?style=flat-square)](LICENSE.md)
+
 Brazilian CNPJ for [Laravel for Go](https://go.laravel.com):
 
 - validation of numeric CNPJs and the 2026 alphanumeric format (check digits, any punctuation);
